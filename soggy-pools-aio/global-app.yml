@@ -2,7 +2,7 @@ manifestVersion: 1
 id: soggy-pools-aio
 category: bitcoin
 name: Soggy Pools AIO (5tratumOS)
-version: "0.2.106-5tratumos"
+version: "0.2.107-5tratumos"
 tagline: Self-hosted SHA-256 and Scrypt solo mining
 description: >-
   5tratumOS testing build of Soggy Pools AIO. Runs your own node and solo
@@ -19,5 +19,5 @@ dependencies: []
 path: ""
 defaultUsername: ""
 defaultPassword: ""
-releaseNotes: "Upgrades eCash (XEC) Bitcoin ABC from 0.33.12 to 0.34.3 for the November 15, 2026 network upgrade. Updates AMD64/ARM64 node binaries and reported node version. Existing blockchain data and mining settings are retained."
+releaseNotes: "Adds XEC real-time target (RTT) difficulty to Discord worker ATH alerts, with separate base and RTT target progress percentages. RTT is a template snapshot at observation time; missing or invalid RTT is shown as unavailable. Updates test webhook previews. Mining logic, confirmed-block alerts, existing blockchain data and settings are unchanged."
 icon: https://raw.githubusercontent.com/SoggyHammyDev/soggy-pools-store/main/soggy-pools-aio/icon.svg
