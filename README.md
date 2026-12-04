@@ -8,7 +8,7 @@ Add this custom store URL in 5tratumOS:
 
 ## Image
 
-`ghcr.io/soggyhammydev/soggy-pools-5tratumos:sha-feaff57e32a0`
+`ghcr.io/soggyhammydev/soggy-pools-5tratumos:sha-26149fcbfee4`
 
 This repository contains **only store metadata and a Docker Compose recipe**; it does not build the app or publish images. The 5tratumOS image is a separate GHCR package from the Umbrel image.
 

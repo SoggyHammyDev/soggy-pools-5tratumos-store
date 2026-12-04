@@ -2,7 +2,7 @@ manifestVersion: 1
 id: soggy-pools-aio
 category: bitcoin
 name: Soggy Pools AIO (5tratumOS)
-version: "0.2.110-5tratumos"
+version: "0.2.111-5tratumos"
 tagline: Self-hosted SHA-256 and Scrypt solo mining
 description: >-
   5tratumOS testing build of Soggy Pools AIO. Runs your own node and solo
@@ -19,5 +19,5 @@ dependencies: []
 path: ""
 defaultUsername: ""
 defaultPassword: ""
-releaseNotes: "When a block is confirmed on any supported pool, only the winning worker's current best share resets on that pool, so Discord can report its next qualifying best. Lifetime bests and other workers and pools are unchanged. Litecoin and Dogecoin share a best-share record; if one share finds both blocks, it resets that record once."
+releaseNotes: "Restores the manual Reset best button on the Workers tab, including Cheetahcoin. After confirmation, it clears the selected worker’s current and lifetime best and rearms Discord for that worker on the selected pool. Automatic post-block resets are unchanged and still preserve lifetime bests."
 icon: https://raw.githubusercontent.com/SoggyHammyDev/soggy-pools-store/main/soggy-pools-aio/icon.svg
